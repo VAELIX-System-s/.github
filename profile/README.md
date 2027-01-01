@@ -4,6 +4,14 @@
 
 <h3 align="center">Custody you can verify.</h3>
 
+<p align="center">
+  <a href="https://github.com/VAELIX-System-s/.github/tree/main/enterprise"><b>Vaelix Enterprise ↗</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://enterprise.vaelix.systems/">enterprise.vaelix.systems</a>
+  &nbsp;·&nbsp;
+  <a href="https://vaelix.systems/">vaelix.systems</a>
+</p>
+
 Vaelix Systems builds the custody platform and the software that runs on
 Vaelix devices. A device on a container records where it is and whether
 its seal holds. It keeps that record even without a signal, and the
