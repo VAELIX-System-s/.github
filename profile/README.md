@@ -27,7 +27,8 @@ Most repositories are private while the product is in early development.
 
 Vaelix Systems is one part of [Vaelix](https://vaelix.systems/).
 Hardware designs and the production line live in
-[Vaelix Manufacturing](https://github.com/Vaelix-Manufacturing).
+[Vaelix Manufacturing](https://github.com/VAELIX-Manufacturing), and research lives in
+[Vaelix Institute](https://github.com/VAELIX-Institute).
 
 ## Security
 
